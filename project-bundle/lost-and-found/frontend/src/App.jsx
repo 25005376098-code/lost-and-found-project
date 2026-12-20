@@ -6,7 +6,7 @@ import Login from './pages/Login.jsx';
 import Register from './pages/Register.jsx';
 import StudentDashboard from './pages/StudentDashboard.jsx';
 import Reportitemform from '../Reportitemform.jsx';
-import SearchItemsPage from './pages/SearchItemsPage.jsx';
+import SearchItemspage from './pages/SearchItemspage.jsx';
 import MyClaimsPage from './pages/MyClaimsPage.jsx';
 import ProfilePage from './pages/ProfilePage.jsx';
 import AdminDashboard from './pages/AdminDashboard.jsx';
