@@ -11,7 +11,7 @@ import MyClaimsPage from './pages/MyClaimsPage.jsx';
 import ProfilePage from './pages/ProfilePage.jsx';
 import AdminDashboard from './pages/AdminDashboard.jsx';
 import AdminItemsPage from './pages/AdminItemsPage.jsx';
-import AdminClaimsPage from './pages/AdminClaimsPage.jsx';
+import AdminClaimspage from './pages/AdminClaimspage.jsx';
 import AdminStudentsPage from './pages/AdminStudentsPage.jsx';
 
 export default function App() {
