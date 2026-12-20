@@ -1,13 +1,5 @@
-const rawBase =
-  import.meta.env.VITE_API_URL ||
-  'https://lost-and-found-backend-gray.vercel.app';
+const API_BASE_URL = 'https://lost-and-found-backend-gray.vercel.app';
 
-const API_BASE_URL = rawBase.startsWith('http')
-  ? rawBase.replace(/\/+$/, '')
-  : `https://${rawBase.replace(/\/+$/, '')}`;
-
-// Small wrapper around fetch. Adds the JWT and turns errors into thrown Errors
-// with the backend's message, so pages can show it directly.
 export async function api(path, { method = 'GET', body, token } = {}) {
   const headers = { 'Content-Type': 'application/json' };
   const stored = token ?? localStorage.getItem('lf_token');
