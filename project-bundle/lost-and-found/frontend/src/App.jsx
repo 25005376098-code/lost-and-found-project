@@ -29,7 +29,7 @@ export default function App() {
 
       {/* Student area */}
       <Route path="/dashboard" element={guard(<StudentDashboard />, 'student')} />
-      <Route path="/search" element={guard(<SearchItemsPage />, 'student')} />
+      <Route path="/search" element={guard(<SearchItemspage />, 'student')} />
       <Route
         path="/report/lost"
         element={guard(<Reportitemform type="lost" />, 'student')}
@@ -44,7 +44,7 @@ export default function App() {
       {/* Admin area */}
       <Route path="/admin" element={guard(<AdminDashboard />, 'admin')} />
       <Route path="/admin/items" element={guard(<AdminItemsPage />, 'admin')} />
-      <Route path="/admin/claims" element={guard(<AdminClaimsPage />, 'admin')} />
+      <Route path="/admin/claims" element={guard(<AdminClaimspage />, 'admin')} />
       <Route path="/admin/students" element={guard(<AdminStudentsPage />, 'admin')} />
 
       <Route path="*" element={<Navigate to="/" replace />} />
